@@ -64,6 +64,35 @@ html,body{width:100%;min-height:100vh;font-family:'Inter',system-ui,sans-serif;b
 .header{animation:fadeUp .6s .05s both;}
 .tech-note{animation:fadeUp .6s .3s both;}
 .footer{animation:fadeUp .6s .4s both;}
+
+/* ── Installer l'application ── */
+.install-zone{display:flex;flex-direction:column;align-items:center;gap:8px;animation:fadeUp .6s .25s both;}
+.install-zone[hidden]{display:none;}
+.install-btn{display:inline-flex;align-items:center;gap:10px;font-family:inherit;font-size:15px;font-weight:600;color:white;background:linear-gradient(135deg,#0057A8,#8B4A8B);border:none;border-radius:14px;padding:14px 26px;cursor:pointer;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:transform .2s,opacity .2s;}
+.install-btn:hover{transform:translateY(-2px);opacity:.92;}
+.install-btn:active{transform:translateY(0);}
+.install-hint{font-size:12px;color:rgba(255,255,255,.4);}
+.inst-overlay{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(3px);}
+.inst-overlay.open{display:flex;}
+.inst-modal{background:#1A1A2E;border:1px solid rgba(255,255,255,.15);border-radius:20px;max-width:460px;width:100%;max-height:90vh;overflow-y:auto;padding:24px 22px;box-shadow:0 20px 60px rgba(0,0,0,.5);}
+.inst-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:14px;}
+.inst-head h2{font-size:19px;font-weight:700;line-height:1.25;}
+.inst-close{font-family:inherit;font-size:22px;line-height:1;background:transparent;border:none;color:rgba(255,255,255,.6);cursor:pointer;padding:2px 6px;}
+.inst-tabs{display:flex;gap:6px;margin-bottom:16px;flex-wrap:wrap;}
+.inst-tab{font-family:inherit;font-size:13px;font-weight:600;color:rgba(255,255,255,.7);background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:7px 14px;cursor:pointer;}
+.inst-tab.active{color:white;background:#0057A8;border-color:#0057A8;}
+.inst-panel{display:none;}
+.inst-panel.active{display:block;}
+.inst-panel ol{list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:12px;}
+.inst-panel li{counter-increment:s;position:relative;padding-left:36px;font-size:14px;line-height:1.5;color:rgba(255,255,255,.85);}
+.inst-panel li::before{content:counter(s);position:absolute;left:0;top:0;width:24px;height:24px;border-radius:50%;background:#8B4A8B;color:white;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+.inst-panel li b{color:white;}
+.inst-note{margin-top:14px;font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.55);background:rgba(255,255,255,.05);border-radius:10px;padding:10px 12px;}
+.inst-qr{margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.1);display:flex;align-items:center;gap:14px;}
+.inst-qr .qr-box{flex:none;width:96px;height:96px;background:white;border-radius:10px;padding:4px;}
+.inst-qr .qr-box svg{width:100%;height:100%;display:block;}
+.inst-qr p{font-size:12.5px;line-height:1.5;color:rgba(255,255,255,.6);}
+.inst-qr p b{color:rgba(255,255,255,.85);}
 </style>
 <script>
 if('serviceWorker' in navigator){
@@ -112,6 +141,10 @@ if('serviceWorker' in navigator){
     </a>
 
   </div>
+  <div class="install-zone" id="installZone" hidden>
+    <button class="install-btn" id="installBtn" type="button">📲 Installer l'application</button>
+    <div class="install-hint">Ajoutez-la sur l'écran d'accueil de votre appareil</div>
+  </div>
   <div class="tech-note">
     <b>Note :</b> Ces applications ont été développées avec le compte Google de l'Église Baptiste de Roubaix pour des raisons pratiques — c'est pourquoi le lien contient "eglisebaptisteroubaix". Elles sont pleinement dédiées aux <b>deux Églises, Union et Baptiste</b>.
   </div>
@@ -126,6 +159,106 @@ if('serviceWorker' in navigator){
     var sz = Math.random()*1.8+0.8;
     s.style.cssText = 'width:'+sz+'px;height:'+sz+'px;left:'+Math.random()*100+'%;top:'+Math.random()*100+'%;--d:'+(2+Math.random()*4)+'s;--delay:'+Math.random()*3+'s;';
     c.appendChild(s);
+  }
+})();
+</script>
+<div class="inst-overlay" id="instOverlay" role="dialog" aria-modal="true" aria-labelledby="instTitle">
+  <div class="inst-modal">
+    <div class="inst-head">
+      <h2 id="instTitle">Installer l'application</h2>
+      <button class="inst-close" id="instClose" type="button" aria-label="Fermer">×</button>
+    </div>
+    <div class="inst-tabs">
+      <button class="inst-tab" type="button" data-tab="android">Android</button>
+      <button class="inst-tab" type="button" data-tab="ios">iPhone / iPad</button>
+      <button class="inst-tab" type="button" data-tab="pc">Ordinateur</button>
+    </div>
+
+    <div class="inst-panel" data-panel="android">
+      <ol>
+        <li>Ouvrez cette page dans <b>Chrome</b>. Si vous l'avez ouverte depuis WhatsApp ou un autre message, touchez <b>⋮</b> puis <b>Ouvrir dans Chrome</b> (ou <b>Ouvrir dans le navigateur</b>).</li>
+        <li>Touchez le menu <b>⋮</b> (trois points verticaux), en haut à droite de Chrome.</li>
+        <li>Touchez <b>Installer l'application</b> (ou <b>Ajouter à l'écran d'accueil</b>).</li>
+        <li>Confirmez avec <b>Installer</b>. L'icône apparaît sur votre écran d'accueil.</li>
+      </ol>
+      <div class="inst-note"><b>Vous ne voyez pas ⋮ ?</b> Vous êtes sans doute dans un autre navigateur ou dans l'affichage intégré d'une autre appli. Copiez le lien et collez-le dans Chrome. Avec Samsung Internet, touchez le menu <b>≡</b> puis <b>Ajouter la page à</b> → <b>Écran d'accueil</b>.</div>
+    </div>
+
+    <div class="inst-panel" data-panel="ios">
+      <ol>
+        <li>Ouvrez cette page dans <b>Safari</b>. L'installation n'est pas proposée dans les autres navigateurs ni dans l'affichage intégré d'une autre appli.</li>
+        <li>Touchez le bouton <b>Partager</b> (le carré avec une flèche vers le haut), en bas de l'écran.</li>
+        <li>Faites défiler le menu et touchez <b>Sur l'écran d'accueil</b>.</li>
+        <li>Touchez <b>Ajouter</b>, en haut à droite.</li>
+      </ol>
+      <div class="inst-note"><b>Bouton Partager introuvable ?</b> Sur iPad, il est en haut de l'écran. Sur iPhone, si la barre du bas est masquée, remontez un peu la page pour la faire réapparaître.</div>
+    </div>
+
+    <div class="inst-panel" data-panel="pc">
+      <ol>
+        <li>Utilisez <b>Chrome</b> ou <b>Edge</b>.</li>
+        <li>Dans la barre d'adresse, à droite, cliquez sur l'icône d'installation (un petit écran avec une flèche). Sinon, ouvrez le menu <b>⋮</b> puis <b>Enregistrer et partager</b> → <b>Installer</b> (Chrome), ou <b>Applications</b> → <b>Installer ce site en tant qu'application</b> (Edge).</li>
+        <li>Confirmez avec <b>Installer</b>.</li>
+      </ol>
+      <div class="inst-note">Sur Mac avec Safari : menu <b>Fichier</b> → <b>Ajouter au Dock</b>.</div>
+    </div>
+
+    <div class="inst-qr">
+      <div class="qr-box"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 41 41" shape-rendering="crispEdges" role="img" aria-label="QR code du lien vers les applis"><path class="qrline" stroke="#1a1a2e" d="M2 2.5h7m2 0h1m1 0h4m4 0h1m2 0h2m6 0h7m-37 1h1m5 0h1m1 0h2m2 0h2m2 0h2m1 0h2m2 0h2m3 0h1m1 0h1m5 0h1m-37 1h1m1 0h3m1 0h1m2 0h2m2 0h1m1 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h2m2 0h1m1 0h2m3 0h1m1 0h1m1 0h3m2 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m1 0h3m1 0h1m1 0h1m4 0h2m2 0h6m3 0h1m3 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m2 0h1m3 0h2m2 0h3m2 0h3m1 0h1m3 0h1m5 0h1m-37 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-29 1h1m4 0h2m1 0h1m5 0h1m1 0h5m-28 1h1m1 0h4m1 0h4m2 0h4m2 0h1m3 0h1m1 0h1m2 0h2m1 0h2m1 0h1m-36 1h3m1 0h1m2 0h1m1 0h1m2 0h1m4 0h7m1 0h3m3 0h2m-31 1h1m1 0h1m1 0h2m3 0h1m2 0h1m4 0h1m1 0h5m1 0h1m1 0h3m4 0h1m-37 1h1m1 0h4m2 0h1m2 0h1m3 0h2m1 0h2m2 0h1m1 0h1m1 0h1m2 0h7m-36 1h2m3 0h3m1 0h1m2 0h4m1 0h1m2 0h1m2 0h2m3 0h1m1 0h2m1 0h1m-34 1h2m1 0h1m6 0h1m2 0h1m3 0h4m2 0h1m1 0h3m1 0h1m2 0h1m1 0h1m-32 1h1m2 0h1m1 0h1m2 0h4m3 0h2m1 0h2m1 0h1m2 0h2m2 0h1m1 0h4m-37 1h5m3 0h4m5 0h2m1 0h1m5 0h9m-35 1h2m1 0h4m2 0h1m3 0h1m2 0h2m2 0h2m2 0h2m1 0h1m2 0h1m3 0h3m-37 1h2m1 0h1m1 0h1m2 0h1m1 0h1m1 0h3m3 0h1m4 0h3m1 0h1m3 0h1m2 0h2m-34 1h1m1 0h4m4 0h1m5 0h3m1 0h8m1 0h2m1 0h1m1 0h1m-36 1h1m2 0h1m2 0h5m1 0h1m1 0h3m4 0h1m1 0h2m2 0h1m1 0h1m1 0h2m1 0h1m-36 1h2m1 0h1m1 0h5m1 0h1m4 0h1m2 0h1m6 0h5m1 0h1m2 0h2m-36 1h2m1 0h1m3 0h1m2 0h3m1 0h1m1 0h2m2 0h2m3 0h4m1 0h4m-35 1h2m2 0h1m1 0h2m1 0h2m1 0h3m4 0h1m1 0h1m1 0h1m3 0h1m1 0h2m1 0h1m1 0h1m1 0h1m-36 1h1m2 0h2m1 0h1m3 0h4m1 0h1m1 0h2m6 0h3m2 0h1m1 0h3m-36 1h1m1 0h1m2 0h2m2 0h1m1 0h2m1 0h1m2 0h1m2 0h1m3 0h1m1 0h1m1 0h1m1 0h1m1 0h2m-34 1h2m1 0h3m1 0h4m1 0h4m1 0h4m1 0h2m1 0h5m2 0h3m-35 1h8m2 0h2m1 0h3m1 0h1m1 0h1m1 0h2m2 0h3m2 0h1m1 0h2m2 0h1m-37 1h1m1 0h2m4 0h1m1 0h2m1 0h2m1 0h1m1 0h1m1 0h1m8 0h1m1 0h4m1 0h1m-37 1h1m1 0h1m2 0h2m1 0h3m4 0h2m2 0h1m2 0h4m1 0h9m-28 1h2m1 0h1m3 0h4m2 0h2m2 0h1m2 0h1m3 0h4m-36 1h7m2 0h1m3 0h3m1 0h3m3 0h1m4 0h1m1 0h1m1 0h3m1 0h1m-37 1h1m5 0h1m1 0h1m2 0h1m1 0h4m3 0h2m1 0h1m1 0h1m1 0h2m3 0h2m1 0h2m-37 1h1m1 0h3m1 0h1m1 0h2m1 0h2m3 0h1m1 0h4m2 0h1m1 0h7m2 0h2m-37 1h1m1 0h3m1 0h1m1 0h1m1 0h2m1 0h2m1 0h1m3 0h3m1 0h2m1 0h2m1 0h2m2 0h2m-36 1h1m1 0h3m1 0h1m2 0h1m12 0h2m1 0h1m5 0h3m1 0h2m-37 1h1m5 0h1m1 0h6m1 0h1m1 0h2m3 0h1m3 0h2m1 0h3m1 0h4m-37 1h7m4 0h2m1 0h1m3 0h3m3 0h1m1 0h1m1 0h1m2 0h1m4 0h1"/></svg></div>
+      <p><b>Installer sur un autre appareil ?</b><br>Scannez ce QR code avec l'appareil photo du téléphone pour ouvrir le portail.</p>
+    </div>
+  </div>
+</div>
+<script>
+(function(){
+  var zone = document.getElementById('installZone');
+  var btn = document.getElementById('installBtn');
+  var overlay = document.getElementById('instOverlay');
+  var closeBtn = document.getElementById('instClose');
+  var deferred = null;
+
+  var standalone = (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
+  if(!standalone){ zone.hidden = false; }
+
+  function detect(){
+    var ua = navigator.userAgent || '';
+    var touchMac = navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1;
+    if(/iPhone|iPad|iPod/.test(ua) || touchMac) return 'ios';
+    if(/Android/.test(ua)) return 'android';
+    return 'pc';
+  }
+
+  function showTab(name){
+    var tabs = overlay.querySelectorAll('.inst-tab');
+    var panels = overlay.querySelectorAll('.inst-panel');
+    for(var i=0;i<tabs.length;i++){ tabs[i].classList.toggle('active', tabs[i].getAttribute('data-tab') === name); }
+    for(var j=0;j<panels.length;j++){ panels[j].classList.toggle('active', panels[j].getAttribute('data-panel') === name); }
+  }
+
+  function openModal(){ showTab(detect()); overlay.classList.add('open'); closeBtn.focus(); }
+  function closeModal(){ overlay.classList.remove('open'); btn.focus(); }
+
+  window.addEventListener('beforeinstallprompt', function(e){ e.preventDefault(); deferred = e; });
+  window.addEventListener('appinstalled', function(){ deferred = null; zone.hidden = true; closeModal(); });
+
+  btn.addEventListener('click', function(){
+    if(deferred){
+      var d = deferred; deferred = null;
+      d.prompt();
+      if(d.userChoice && d.userChoice.then){
+        d.userChoice.then(function(c){ if(c && c.outcome !== 'accepted'){ openModal(); } });
+      }
+    } else {
+      openModal();
+    }
+  });
+
+  closeBtn.addEventListener('click', closeModal);
+  overlay.addEventListener('click', function(e){ if(e.target === overlay){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && overlay.classList.contains('open')){ closeModal(); } });
+  var tabs = overlay.querySelectorAll('.inst-tab');
+  for(var i=0;i<tabs.length;i++){
+    tabs[i].addEventListener('click', function(){ showTab(this.getAttribute('data-tab')); });
   }
 })();
 </script>
