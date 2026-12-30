@@ -1,0 +1,4923 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Eglise Roubaix//Agenda Mensuel//FR
+CALNAME:Agenda — Église CEU et Baptiste
+X-WR-CALNAME:Agenda — Église CEU et Baptiste
+X-WR-TIMEZONE:Europe/Paris
+METHOD:PUBLISH
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:culte-2026-01-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260104T100000
+DTEND;TZID=Europe/Paris:20260104T113000
+SUMMARY:Culte du dimanche — Tadeusz POREBA
+DESCRIPTION:Prédicateur : Tadeusz POREBA\nPrésident : Tadeusz POREBA\nType 
+ : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-01-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260111T100000
+DTEND;TZID=Europe/Paris:20260111T113000
+SUMMARY:Culte du dimanche — Xavier POREBA
+DESCRIPTION:Prédicateur : Xavier POREBA\nPrésident : Mateusz JAWDYK
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-01-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260118T100000
+DTEND;TZID=Europe/Paris:20260118T113000
+SUMMARY:Culte du dimanche — Fabrice FLORINS
+DESCRIPTION:Prédicateur : Fabrice FLORINS\nPrésident : Sylvain LUBAN
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-01-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260125T100000
+DTEND;TZID=Europe/Paris:20260125T113000
+SUMMARY:Culte du dimanche — Ronnie KOLODZIEJSKI
+DESCRIPTION:Prédicateur : Ronnie KOLODZIEJSKI\nPrésident : Tadeusz POREBA
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-02-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260201T100000
+DTEND;TZID=Europe/Paris:20260201T113000
+SUMMARY:Culte du dimanche — Silvain LUBAN
+DESCRIPTION:Prédicateur : Silvain LUBAN\nPrésident : Tadeusz POREBA\nType :
+  Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-02-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260208T100000
+DTEND;TZID=Europe/Paris:20260208T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-02-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260215T100000
+DTEND;TZID=Europe/Paris:20260215T113000
+SUMMARY:Culte du dimanche — Bogdan ZAJAC
+DESCRIPTION:Prédicateur : Bogdan ZAJAC\nPrésident : Xavier POREBA
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-02-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260222T100000
+DTEND;TZID=Europe/Paris:20260222T113000
+SUMMARY:Culte du dimanche — Témoignages : PATON et F. BIKOUTA
+DESCRIPTION:Prédicateur : Témoignages : PATON et F. BIKOUTA\nPrésident : Ta
+ deusz POREBA\nType : Petit-déjeuner
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-03-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260301T100000
+DTEND;TZID=Europe/Paris:20260301T113000
+SUMMARY:Culte du dimanche — J-P et Dolorès KASEMIERCZACK
+DESCRIPTION:Prédicateur : J-P et Dolorès KASEMIERCZACK\nPrésident : Philipp
+ e PEM\nType : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-03-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260308T100000
+DTEND;TZID=Europe/Paris:20260308T113000
+SUMMARY:Culte du dimanche — Mateusz JAWDYK
+DESCRIPTION:Prédicateur : Mateusz JAWDYK
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-03-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260315T100000
+DTEND;TZID=Europe/Paris:20260315T113000
+SUMMARY:Culte du dimanche — Invité de Pologne
+DESCRIPTION:Prédicateur : Invité de Pologne
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-03-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260322T100000
+DTEND;TZID=Europe/Paris:20260322T113000
+SUMMARY:Culte du dimanche — Josué et Kely PACHECO
+DESCRIPTION:Prédicateur : Josué et Kely PACHECO
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-03-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260329T100000
+DTEND;TZID=Europe/Paris:20260329T113000
+SUMMARY:Culte du dimanche — Jean BARTHABURU
+DESCRIPTION:Prédicateur : Jean BARTHABURU
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-04-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260405T100000
+DTEND;TZID=Europe/Paris:20260405T113000
+SUMMARY:Culte du dimanche — Xavier POREBA
+DESCRIPTION:Prédicateur : Xavier POREBA\nType : Sainte-Cène\n🍷 Sainte-Cène
+  ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-04-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260412T100000
+DTEND;TZID=Europe/Paris:20260412T113000
+SUMMARY:Culte du dimanche — Culte par les jeunes
+DESCRIPTION:Prédicateur : Culte par les jeunes\nPrésident : Jeunes
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-04-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260419T100000
+DTEND;TZID=Europe/Paris:20260419T113000
+SUMMARY:Culte du dimanche — Tadeusz POREBA
+DESCRIPTION:Prédicateur : Tadeusz POREBA\nNote : PhPEM à VIE NOUVELLE
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-04-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260426T100000
+DTEND;TZID=Europe/Paris:20260426T113000
+SUMMARY:Culte du dimanche — Erdan BEKIROVIC
+DESCRIPTION:Prédicateur : Erdan BEKIROVIC
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-05-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260503T100000
+DTEND;TZID=Europe/Paris:20260503T113000
+SUMMARY:Culte du dimanche — Silvain LUBAN
+DESCRIPTION:Prédicateur : Silvain LUBAN\nPrésident : Fabrice FLORINS\nType 
+ : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-05-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260510T100000
+DTEND;TZID=Europe/Paris:20260510T113000
+SUMMARY:Culte du dimanche — Bogdan ZAJAC
+DESCRIPTION:Prédicateur : Bogdan ZAJAC\nPrésident : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-05-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260517T100000
+DTEND;TZID=Europe/Paris:20260517T113000
+SUMMARY:Culte du dimanche — Fabrice FLORINS
+DESCRIPTION:Prédicateur : Fabrice FLORINS
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-05-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260524T100000
+DTEND;TZID=Europe/Paris:20260524T113000
+SUMMARY:Culte du dimanche — Bernard VERDIERE
+DESCRIPTION:Prédicateur : Bernard VERDIERE\nNote : PhPEM à VIE NOUVELLE
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-05-31@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260531T100000
+DTEND;TZID=Europe/Paris:20260531T113000
+SUMMARY:Culte du dimanche — Mateusz JAWDYK
+DESCRIPTION:Prédicateur : Mateusz JAWDYK
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-06-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260607T100000
+DTEND;TZID=Europe/Paris:20260607T113000
+SUMMARY:Culte du dimanche — Fête de l'Écodim
+DESCRIPTION:Prédicateur : Fête de l'Écodim\nPrésident : Tadeusz POREBA
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-06-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260614T100000
+DTEND;TZID=Europe/Paris:20260614T113000
+SUMMARY:Culte du dimanche — Xavier POREBA
+DESCRIPTION:Prédicateur : Xavier POREBA\nPrésident : Xavier POREBA\nType : 
+ Sainte-Cène\n🍷 Sainte-Cène ce dimanche\nNote : Table de publication
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-06-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260621T100000
+DTEND;TZID=Europe/Paris:20260621T113000
+SUMMARY:Culte du dimanche — Philippe PEM (Pacours de vie)
+DESCRIPTION:Prédicateur : Philippe PEM (Pacours de vie)\nPrésident : Tadeus
+ z POREBA\nType : Petit-déjeuner
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-06-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260628T100000
+DTEND;TZID=Europe/Paris:20260628T113000
+SUMMARY:Culte du dimanche — Xavier POREBA
+DESCRIPTION:Prédicateur : Xavier POREBA\nPrésident : Philippe PEM\nNote : P
+ st Tadeusz et Lydie en déplacement Église AdD d'Ancenis (44)
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-07-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260705T100000
+DTEND;TZID=Europe/Paris:20260705T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM\nPrésident : Tadeusz POREBA\nType : 
+ Sainte-Cène + Culte de louange\nNote : Culte de louange
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-07-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260712T100000
+DTEND;TZID=Europe/Paris:20260712T113000
+SUMMARY:Culte du dimanche — Bernard VERDIERE
+DESCRIPTION:Prédicateur : Bernard VERDIERE\nPrésident : Tadeusz POREBA\nNot
+ e : PhPEM à VIE NOUVELLE
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-07-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260719T100000
+DTEND;TZID=Europe/Paris:20260719T113000
+SUMMARY:Culte du dimanche — Erdan BEKIROVIC
+DESCRIPTION:Prédicateur : Erdan BEKIROVIC\nPrésident : Geoffrey Dardenne\nN
+ ote : Tadeusz & Lydie : En congés du 20/07 au 08/08 inclus.
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-07-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260726T100000
+DTEND;TZID=Europe/Paris:20260726T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-08-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260802T100000
+DTEND;TZID=Europe/Paris:20260802T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM\nType : Sainte-Cène\n🍷 Sainte-Cène 
+ ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-08-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260809T100000
+DTEND;TZID=Europe/Paris:20260809T113000
+SUMMARY:Culte du dimanche — Mateusz JAWDYK
+DESCRIPTION:Prédicateur : Mateusz JAWDYK\nNote : PhPEM congés du 10 au 29 a
+ oût inclus
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-08-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260816T100000
+DTEND;TZID=Europe/Paris:20260816T113000
+SUMMARY:Culte du dimanche — Silvain LUBAN
+DESCRIPTION:Prédicateur : Silvain LUBAN
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-08-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260823T100000
+DTEND;TZID=Europe/Paris:20260823T113000
+SUMMARY:Culte du dimanche — Invité : Viclaire
+DESCRIPTION:Prédicateur : Invité : Viclaire\nNote : invité
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-08-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260830T100000
+DTEND;TZID=Europe/Paris:20260830T113000
+SUMMARY:Culte du dimanche — Fabrice FLORINS
+DESCRIPTION:Prédicateur : Fabrice FLORINS
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-09-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260906T100000
+DTEND;TZID=Europe/Paris:20260906T113000
+SUMMARY:Culte du dimanche — Tadeusz POREBA
+DESCRIPTION:Prédicateur : Tadeusz POREBA\nPrésident : Philippe PEM\nType : 
+ Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-09-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260913T100000
+DTEND;TZID=Europe/Paris:20260913T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-09-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260920T100000
+DTEND;TZID=Europe/Paris:20260920T113000
+SUMMARY:Culte du dimanche — Invité : Frédéric Manceau de Portes Ouvertes
+DESCRIPTION:Prédicateur : Invité : Frédéric Manceau de Portes Ouvertes\nNot
+ e : invité
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-09-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20260927T100000
+DTEND;TZID=Europe/Paris:20260927T113000
+SUMMARY:Culte du dimanche — Bernard VERDIERE
+DESCRIPTION:Prédicateur : Bernard VERDIERE
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-10-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261004T100000
+DTEND;TZID=Europe/Paris:20261004T113000
+SUMMARY:Culte du dimanche — Culte interéglises agglo lilloise : Pasteur Thi
+ erry LE GALL
+DESCRIPTION:Prédicateur : Culte interéglises agglo lilloise : Pasteur Thier
+ ry LE GALL\nType : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-10-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261011T100000
+DTEND;TZID=Europe/Paris:20261011T113000
+SUMMARY:Culte du dimanche — Jean BARTHABURU
+DESCRIPTION:Prédicateur : Jean BARTHABURU\nPrésident : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-10-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261018T100000
+DTEND;TZID=Europe/Paris:20261018T113000
+SUMMARY:Culte du dimanche — Xavier POREBA
+DESCRIPTION:Prédicateur : Xavier POREBA
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-10-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261025T100000
+DTEND;TZID=Europe/Paris:20261025T113000
+SUMMARY:Culte du dimanche — Bogdan ZAJAC
+DESCRIPTION:Prédicateur : Bogdan ZAJAC\nPrésident : Fabrice FLORINS
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-11-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261101T100000
+DTEND;TZID=Europe/Paris:20261101T113000
+SUMMARY:Culte du dimanche — Tadeusz POREBA
+DESCRIPTION:Prédicateur : Tadeusz POREBA\nPrésident : Philippe PEM\nType : 
+ Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-11-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261108T100000
+DTEND;TZID=Europe/Paris:20261108T113000
+SUMMARY:Culte du dimanche — CAMBRAI - Culte en commun
+DESCRIPTION:Prédicateur : CAMBRAI - Culte en commun\nPrésident : Pst Joël T
+ hobois\nNote : Culte en commun
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-11-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261115T100000
+DTEND;TZID=Europe/Paris:20261115T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM\nNote : Spécial "Dimanche de l'Églis
+ e persécutée" avec l'Ecodim
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-11-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261122T100000
+DTEND;TZID=Europe/Paris:20261122T113000
+SUMMARY:Culte du dimanche — évangéliste Morgan LUCIANI de Paris
+DESCRIPTION:Prédicateur : évangéliste Morgan LUCIANI de Paris\nPrésident : 
+ Fabrice FLORINS\nNote : Culte SPÉCIAL Petit-déjeuner
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-11-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261129T100000
+DTEND;TZID=Europe/Paris:20261129T113000
+SUMMARY:Culte du dimanche — Tadeusz POREBA
+DESCRIPTION:Prédicateur : Tadeusz POREBA\nPrésident : Philippe PEM\nNote : 
+ Culte de baptême + Sainte cène
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-12-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261206T100000
+DTEND;TZID=Europe/Paris:20261206T113000
+SUMMARY:Culte du dimanche — Fabrice FLORINS
+DESCRIPTION:Prédicateur : Fabrice FLORINS\nType : Sainte-Cène\n🍷 Sainte-Cè
+ ne ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-12-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261213T100000
+DTEND;TZID=Europe/Paris:20261213T113000
+SUMMARY:Culte du dimanche — Culte Noël
+DESCRIPTION:Prédicateur : Culte Noël
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-12-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261220T100000
+DTEND;TZID=Europe/Paris:20261220T113000
+SUMMARY:Culte du dimanche — Viclaire
+DESCRIPTION:Prédicateur : Viclaire\nPrésident : Tadeusz POREBA
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2026-12-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20261227T100000
+DTEND;TZID=Europe/Paris:20261227T113000
+SUMMARY:Culte du dimanche — Tadeusz POREBA
+DESCRIPTION:Prédicateur : Tadeusz POREBA\nPrésident : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-01-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270103T100000
+DTEND;TZID=Europe/Paris:20270103T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM\nType : Sainte-Cène\n🍷 Sainte-Cène 
+ ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-01-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270110T100000
+DTEND;TZID=Europe/Paris:20270110T113000
+SUMMARY:Culte du dimanche — Bogdan ZAJAC
+DESCRIPTION:Prédicateur : Bogdan ZAJAC
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-01-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270117T100000
+DTEND;TZID=Europe/Paris:20270117T113000
+SUMMARY:Culte du dimanche — Xavier POREBA
+DESCRIPTION:Prédicateur : Xavier POREBA\nNote : Invitée missionnaire : Débo
+ rah
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-01-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270124T100000
+DTEND;TZID=Europe/Paris:20270124T113000
+SUMMARY:Culte du dimanche — Jean BARTHABURU
+DESCRIPTION:Prédicateur : Jean BARTHABURU\nPrésident : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-01-31@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270131T100000
+DTEND;TZID=Europe/Paris:20270131T113000
+SUMMARY:Culte du dimanche — Tadeusz POREBA
+DESCRIPTION:Prédicateur : Tadeusz POREBA
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-02-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270207T100000
+DTEND;TZID=Europe/Paris:20270207T113000
+SUMMARY:Culte du dimanche — Mateusz JAWDYK
+DESCRIPTION:Prédicateur : Mateusz JAWDYK\nType : Baptême + Sainte-Cène
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-02-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270214T100000
+DTEND;TZID=Europe/Paris:20270214T113000
+SUMMARY:Culte du dimanche — Silvain LUBAN
+DESCRIPTION:Prédicateur : Silvain LUBAN
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-02-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270221T100000
+DTEND;TZID=Europe/Paris:20270221T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM\nPrésident : Silvain LUBAN
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-02-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270228T100000
+DTEND;TZID=Europe/Paris:20270228T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-03-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270307T100000
+DTEND;TZID=Europe/Paris:20270307T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Président : Philippe PEM\nType : Sainte-Cène\n🍷 Sainte-Cène ce
+  dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-03-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270314T100000
+DTEND;TZID=Europe/Paris:20270314T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-03-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270321T100000
+DTEND;TZID=Europe/Paris:20270321T113000
+SUMMARY:Culte du dimanche — Jean BARTHABURU
+DESCRIPTION:Prédicateur : Jean BARTHABURU
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-03-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270328T100000
+DTEND;TZID=Europe/Paris:20270328T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-04-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270404T100000
+DTEND;TZID=Europe/Paris:20270404T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-04-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270411T100000
+DTEND;TZID=Europe/Paris:20270411T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-04-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270418T100000
+DTEND;TZID=Europe/Paris:20270418T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Président : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-04-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270425T100000
+DTEND;TZID=Europe/Paris:20270425T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-05-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270502T100000
+DTEND;TZID=Europe/Paris:20270502T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-05-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270509T100000
+DTEND;TZID=Europe/Paris:20270509T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Président : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-05-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270516T100000
+DTEND;TZID=Europe/Paris:20270516T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-05-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270523T100000
+DTEND;TZID=Europe/Paris:20270523T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-05-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270530T100000
+DTEND;TZID=Europe/Paris:20270530T113000
+SUMMARY:Culte du dimanche — Philippe PEM
+DESCRIPTION:Prédicateur : Philippe PEM
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-06-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270606T100000
+DTEND;TZID=Europe/Paris:20270606T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-06-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270613T100000
+DTEND;TZID=Europe/Paris:20270613T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-06-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270620T100000
+DTEND;TZID=Europe/Paris:20270620T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-06-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270627T100000
+DTEND;TZID=Europe/Paris:20270627T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-07-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270704T100000
+DTEND;TZID=Europe/Paris:20270704T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-07-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270711T100000
+DTEND;TZID=Europe/Paris:20270711T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-07-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270718T100000
+DTEND;TZID=Europe/Paris:20270718T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-07-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270725T100000
+DTEND;TZID=Europe/Paris:20270725T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-08-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270801T100000
+DTEND;TZID=Europe/Paris:20270801T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-08-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270808T100000
+DTEND;TZID=Europe/Paris:20270808T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-08-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270815T100000
+DTEND;TZID=Europe/Paris:20270815T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-08-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270822T100000
+DTEND;TZID=Europe/Paris:20270822T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-08-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270829T100000
+DTEND;TZID=Europe/Paris:20270829T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-09-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270905T100000
+DTEND;TZID=Europe/Paris:20270905T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-09-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270912T100000
+DTEND;TZID=Europe/Paris:20270912T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-09-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270919T100000
+DTEND;TZID=Europe/Paris:20270919T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-09-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20270926T100000
+DTEND;TZID=Europe/Paris:20270926T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-10-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271003T100000
+DTEND;TZID=Europe/Paris:20271003T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-10-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271010T100000
+DTEND;TZID=Europe/Paris:20271010T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-10-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271017T100000
+DTEND;TZID=Europe/Paris:20271017T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-10-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271024T100000
+DTEND;TZID=Europe/Paris:20271024T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-10-31@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271031T100000
+DTEND;TZID=Europe/Paris:20271031T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-11-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271107T100000
+DTEND;TZID=Europe/Paris:20271107T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-11-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271114T100000
+DTEND;TZID=Europe/Paris:20271114T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-11-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271121T100000
+DTEND;TZID=Europe/Paris:20271121T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-11-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271128T100000
+DTEND;TZID=Europe/Paris:20271128T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-12-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271205T100000
+DTEND;TZID=Europe/Paris:20271205T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-12-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271212T100000
+DTEND;TZID=Europe/Paris:20271212T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-12-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271219T100000
+DTEND;TZID=Europe/Paris:20271219T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2027-12-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20271226T100000
+DTEND;TZID=Europe/Paris:20271226T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-01-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280102T100000
+DTEND;TZID=Europe/Paris:20280102T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-01-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280109T100000
+DTEND;TZID=Europe/Paris:20280109T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-01-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280116T100000
+DTEND;TZID=Europe/Paris:20280116T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-01-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280123T100000
+DTEND;TZID=Europe/Paris:20280123T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-01-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280130T100000
+DTEND;TZID=Europe/Paris:20280130T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-02-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280206T100000
+DTEND;TZID=Europe/Paris:20280206T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-02-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280213T100000
+DTEND;TZID=Europe/Paris:20280213T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-02-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280220T100000
+DTEND;TZID=Europe/Paris:20280220T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-02-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280227T100000
+DTEND;TZID=Europe/Paris:20280227T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-03-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280305T100000
+DTEND;TZID=Europe/Paris:20280305T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-03-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280312T100000
+DTEND;TZID=Europe/Paris:20280312T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-03-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280319T100000
+DTEND;TZID=Europe/Paris:20280319T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-03-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280326T100000
+DTEND;TZID=Europe/Paris:20280326T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-04-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280402T100000
+DTEND;TZID=Europe/Paris:20280402T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-04-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280409T100000
+DTEND;TZID=Europe/Paris:20280409T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-04-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280416T100000
+DTEND;TZID=Europe/Paris:20280416T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-04-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280423T100000
+DTEND;TZID=Europe/Paris:20280423T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-04-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280430T100000
+DTEND;TZID=Europe/Paris:20280430T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-05-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280507T100000
+DTEND;TZID=Europe/Paris:20280507T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-05-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280514T100000
+DTEND;TZID=Europe/Paris:20280514T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-05-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280521T100000
+DTEND;TZID=Europe/Paris:20280521T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-05-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280528T100000
+DTEND;TZID=Europe/Paris:20280528T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-06-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280604T100000
+DTEND;TZID=Europe/Paris:20280604T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-06-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280611T100000
+DTEND;TZID=Europe/Paris:20280611T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-06-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280618T100000
+DTEND;TZID=Europe/Paris:20280618T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-06-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280625T100000
+DTEND;TZID=Europe/Paris:20280625T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-07-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280702T100000
+DTEND;TZID=Europe/Paris:20280702T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-07-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280709T100000
+DTEND;TZID=Europe/Paris:20280709T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-07-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280716T100000
+DTEND;TZID=Europe/Paris:20280716T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-07-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280723T100000
+DTEND;TZID=Europe/Paris:20280723T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-07-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280730T100000
+DTEND;TZID=Europe/Paris:20280730T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-08-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280806T100000
+DTEND;TZID=Europe/Paris:20280806T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-08-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280813T100000
+DTEND;TZID=Europe/Paris:20280813T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-08-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280820T100000
+DTEND;TZID=Europe/Paris:20280820T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-08-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280827T100000
+DTEND;TZID=Europe/Paris:20280827T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-09-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280903T100000
+DTEND;TZID=Europe/Paris:20280903T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-09-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280910T100000
+DTEND;TZID=Europe/Paris:20280910T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-09-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280917T100000
+DTEND;TZID=Europe/Paris:20280917T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-09-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20280924T100000
+DTEND;TZID=Europe/Paris:20280924T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-10-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281001T100000
+DTEND;TZID=Europe/Paris:20281001T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-10-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281008T100000
+DTEND;TZID=Europe/Paris:20281008T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-10-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281015T100000
+DTEND;TZID=Europe/Paris:20281015T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-10-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281022T100000
+DTEND;TZID=Europe/Paris:20281022T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-10-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281029T100000
+DTEND;TZID=Europe/Paris:20281029T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-11-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281105T100000
+DTEND;TZID=Europe/Paris:20281105T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-11-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281112T100000
+DTEND;TZID=Europe/Paris:20281112T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-11-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281119T100000
+DTEND;TZID=Europe/Paris:20281119T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-11-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281126T100000
+DTEND;TZID=Europe/Paris:20281126T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-12-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281203T100000
+DTEND;TZID=Europe/Paris:20281203T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-12-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281210T100000
+DTEND;TZID=Europe/Paris:20281210T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-12-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281217T100000
+DTEND;TZID=Europe/Paris:20281217T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-12-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281224T100000
+DTEND;TZID=Europe/Paris:20281224T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2028-12-31@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20281231T100000
+DTEND;TZID=Europe/Paris:20281231T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-01-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290107T100000
+DTEND;TZID=Europe/Paris:20290107T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-01-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290114T100000
+DTEND;TZID=Europe/Paris:20290114T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-01-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290121T100000
+DTEND;TZID=Europe/Paris:20290121T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-01-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290128T100000
+DTEND;TZID=Europe/Paris:20290128T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-02-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290204T100000
+DTEND;TZID=Europe/Paris:20290204T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-02-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290211T100000
+DTEND;TZID=Europe/Paris:20290211T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-02-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290218T100000
+DTEND;TZID=Europe/Paris:20290218T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-02-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290225T100000
+DTEND;TZID=Europe/Paris:20290225T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-03-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290304T100000
+DTEND;TZID=Europe/Paris:20290304T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-03-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290311T100000
+DTEND;TZID=Europe/Paris:20290311T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-03-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290318T100000
+DTEND;TZID=Europe/Paris:20290318T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-03-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290325T100000
+DTEND;TZID=Europe/Paris:20290325T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-04-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290401T100000
+DTEND;TZID=Europe/Paris:20290401T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-04-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290408T100000
+DTEND;TZID=Europe/Paris:20290408T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-04-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290415T100000
+DTEND;TZID=Europe/Paris:20290415T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-04-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290422T100000
+DTEND;TZID=Europe/Paris:20290422T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-04-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290429T100000
+DTEND;TZID=Europe/Paris:20290429T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-05-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290506T100000
+DTEND;TZID=Europe/Paris:20290506T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-05-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290513T100000
+DTEND;TZID=Europe/Paris:20290513T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-05-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290520T100000
+DTEND;TZID=Europe/Paris:20290520T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-05-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290527T100000
+DTEND;TZID=Europe/Paris:20290527T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-06-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290603T100000
+DTEND;TZID=Europe/Paris:20290603T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-06-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290610T100000
+DTEND;TZID=Europe/Paris:20290610T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-06-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290617T100000
+DTEND;TZID=Europe/Paris:20290617T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-06-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290624T100000
+DTEND;TZID=Europe/Paris:20290624T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-07-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290701T100000
+DTEND;TZID=Europe/Paris:20290701T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-07-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290708T100000
+DTEND;TZID=Europe/Paris:20290708T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-07-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290715T100000
+DTEND;TZID=Europe/Paris:20290715T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-07-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290722T100000
+DTEND;TZID=Europe/Paris:20290722T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-07-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290729T100000
+DTEND;TZID=Europe/Paris:20290729T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-08-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290805T100000
+DTEND;TZID=Europe/Paris:20290805T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-08-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290812T100000
+DTEND;TZID=Europe/Paris:20290812T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-08-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290819T100000
+DTEND;TZID=Europe/Paris:20290819T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-08-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290826T100000
+DTEND;TZID=Europe/Paris:20290826T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-09-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290902T100000
+DTEND;TZID=Europe/Paris:20290902T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-09-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290909T100000
+DTEND;TZID=Europe/Paris:20290909T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-09-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290916T100000
+DTEND;TZID=Europe/Paris:20290916T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-09-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290923T100000
+DTEND;TZID=Europe/Paris:20290923T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-09-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20290930T100000
+DTEND;TZID=Europe/Paris:20290930T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-10-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291007T100000
+DTEND;TZID=Europe/Paris:20291007T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-10-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291014T100000
+DTEND;TZID=Europe/Paris:20291014T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-10-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291021T100000
+DTEND;TZID=Europe/Paris:20291021T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-10-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291028T100000
+DTEND;TZID=Europe/Paris:20291028T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-11-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291104T100000
+DTEND;TZID=Europe/Paris:20291104T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-11-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291111T100000
+DTEND;TZID=Europe/Paris:20291111T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-11-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291118T100000
+DTEND;TZID=Europe/Paris:20291118T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-11-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291125T100000
+DTEND;TZID=Europe/Paris:20291125T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-12-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291202T100000
+DTEND;TZID=Europe/Paris:20291202T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-12-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291209T100000
+DTEND;TZID=Europe/Paris:20291209T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-12-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291216T100000
+DTEND;TZID=Europe/Paris:20291216T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-12-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291223T100000
+DTEND;TZID=Europe/Paris:20291223T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2029-12-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20291230T100000
+DTEND;TZID=Europe/Paris:20291230T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-01-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300106T100000
+DTEND;TZID=Europe/Paris:20300106T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-01-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300113T100000
+DTEND;TZID=Europe/Paris:20300113T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-01-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300120T100000
+DTEND;TZID=Europe/Paris:20300120T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-01-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300127T100000
+DTEND;TZID=Europe/Paris:20300127T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-02-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300203T100000
+DTEND;TZID=Europe/Paris:20300203T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-02-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300210T100000
+DTEND;TZID=Europe/Paris:20300210T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-02-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300217T100000
+DTEND;TZID=Europe/Paris:20300217T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-02-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300224T100000
+DTEND;TZID=Europe/Paris:20300224T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-03-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300303T100000
+DTEND;TZID=Europe/Paris:20300303T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-03-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300310T100000
+DTEND;TZID=Europe/Paris:20300310T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-03-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300317T100000
+DTEND;TZID=Europe/Paris:20300317T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-03-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300324T100000
+DTEND;TZID=Europe/Paris:20300324T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-03-31@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300331T100000
+DTEND;TZID=Europe/Paris:20300331T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-04-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300407T100000
+DTEND;TZID=Europe/Paris:20300407T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-04-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300414T100000
+DTEND;TZID=Europe/Paris:20300414T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-04-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300421T100000
+DTEND;TZID=Europe/Paris:20300421T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-04-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300428T100000
+DTEND;TZID=Europe/Paris:20300428T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-05-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300505T100000
+DTEND;TZID=Europe/Paris:20300505T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-05-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300512T100000
+DTEND;TZID=Europe/Paris:20300512T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-05-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300519T100000
+DTEND;TZID=Europe/Paris:20300519T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-05-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300526T100000
+DTEND;TZID=Europe/Paris:20300526T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-06-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300602T100000
+DTEND;TZID=Europe/Paris:20300602T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-06-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300609T100000
+DTEND;TZID=Europe/Paris:20300609T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-06-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300616T100000
+DTEND;TZID=Europe/Paris:20300616T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-06-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300623T100000
+DTEND;TZID=Europe/Paris:20300623T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-06-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300630T100000
+DTEND;TZID=Europe/Paris:20300630T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-07-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300707T100000
+DTEND;TZID=Europe/Paris:20300707T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-07-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300714T100000
+DTEND;TZID=Europe/Paris:20300714T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-07-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300721T100000
+DTEND;TZID=Europe/Paris:20300721T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-07-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300728T100000
+DTEND;TZID=Europe/Paris:20300728T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-08-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300804T100000
+DTEND;TZID=Europe/Paris:20300804T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-08-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300811T100000
+DTEND;TZID=Europe/Paris:20300811T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-08-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300818T100000
+DTEND;TZID=Europe/Paris:20300818T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-08-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300825T100000
+DTEND;TZID=Europe/Paris:20300825T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-09-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300901T100000
+DTEND;TZID=Europe/Paris:20300901T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-09-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300908T100000
+DTEND;TZID=Europe/Paris:20300908T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-09-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300915T100000
+DTEND;TZID=Europe/Paris:20300915T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-09-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300922T100000
+DTEND;TZID=Europe/Paris:20300922T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-09-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20300929T100000
+DTEND;TZID=Europe/Paris:20300929T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-10-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301006T100000
+DTEND;TZID=Europe/Paris:20301006T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-10-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301013T100000
+DTEND;TZID=Europe/Paris:20301013T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-10-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301020T100000
+DTEND;TZID=Europe/Paris:20301020T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-10-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301027T100000
+DTEND;TZID=Europe/Paris:20301027T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-11-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301103T100000
+DTEND;TZID=Europe/Paris:20301103T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-11-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301110T100000
+DTEND;TZID=Europe/Paris:20301110T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-11-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301117T100000
+DTEND;TZID=Europe/Paris:20301117T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-11-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301124T100000
+DTEND;TZID=Europe/Paris:20301124T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-12-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301201T100000
+DTEND;TZID=Europe/Paris:20301201T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-12-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301208T100000
+DTEND;TZID=Europe/Paris:20301208T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-12-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301215T100000
+DTEND;TZID=Europe/Paris:20301215T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-12-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301222T100000
+DTEND;TZID=Europe/Paris:20301222T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2030-12-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20301229T100000
+DTEND;TZID=Europe/Paris:20301229T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-01-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310105T100000
+DTEND;TZID=Europe/Paris:20310105T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-01-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310112T100000
+DTEND;TZID=Europe/Paris:20310112T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-01-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310119T100000
+DTEND;TZID=Europe/Paris:20310119T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-01-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310126T100000
+DTEND;TZID=Europe/Paris:20310126T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-02-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310202T100000
+DTEND;TZID=Europe/Paris:20310202T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-02-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310209T100000
+DTEND;TZID=Europe/Paris:20310209T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-02-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310216T100000
+DTEND;TZID=Europe/Paris:20310216T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-02-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310223T100000
+DTEND;TZID=Europe/Paris:20310223T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-03-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310302T100000
+DTEND;TZID=Europe/Paris:20310302T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-03-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310309T100000
+DTEND;TZID=Europe/Paris:20310309T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-03-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310316T100000
+DTEND;TZID=Europe/Paris:20310316T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-03-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310323T100000
+DTEND;TZID=Europe/Paris:20310323T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-03-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310330T100000
+DTEND;TZID=Europe/Paris:20310330T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-04-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310406T100000
+DTEND;TZID=Europe/Paris:20310406T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-04-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310413T100000
+DTEND;TZID=Europe/Paris:20310413T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-04-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310420T100000
+DTEND;TZID=Europe/Paris:20310420T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-04-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310427T100000
+DTEND;TZID=Europe/Paris:20310427T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-05-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310504T100000
+DTEND;TZID=Europe/Paris:20310504T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-05-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310511T100000
+DTEND;TZID=Europe/Paris:20310511T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-05-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310518T100000
+DTEND;TZID=Europe/Paris:20310518T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-05-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310525T100000
+DTEND;TZID=Europe/Paris:20310525T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-06-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310601T100000
+DTEND;TZID=Europe/Paris:20310601T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-06-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310608T100000
+DTEND;TZID=Europe/Paris:20310608T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-06-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310615T100000
+DTEND;TZID=Europe/Paris:20310615T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-06-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310622T100000
+DTEND;TZID=Europe/Paris:20310622T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-06-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310629T100000
+DTEND;TZID=Europe/Paris:20310629T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-07-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310706T100000
+DTEND;TZID=Europe/Paris:20310706T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-07-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310713T100000
+DTEND;TZID=Europe/Paris:20310713T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-07-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310720T100000
+DTEND;TZID=Europe/Paris:20310720T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-07-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310727T100000
+DTEND;TZID=Europe/Paris:20310727T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-08-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310803T100000
+DTEND;TZID=Europe/Paris:20310803T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-08-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310810T100000
+DTEND;TZID=Europe/Paris:20310810T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-08-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310817T100000
+DTEND;TZID=Europe/Paris:20310817T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-08-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310824T100000
+DTEND;TZID=Europe/Paris:20310824T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-08-31@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310831T100000
+DTEND;TZID=Europe/Paris:20310831T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-09-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310907T100000
+DTEND;TZID=Europe/Paris:20310907T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-09-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310914T100000
+DTEND;TZID=Europe/Paris:20310914T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-09-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310921T100000
+DTEND;TZID=Europe/Paris:20310921T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-09-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20310928T100000
+DTEND;TZID=Europe/Paris:20310928T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-10-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311005T100000
+DTEND;TZID=Europe/Paris:20311005T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-10-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311012T100000
+DTEND;TZID=Europe/Paris:20311012T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-10-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311019T100000
+DTEND;TZID=Europe/Paris:20311019T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-10-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311026T100000
+DTEND;TZID=Europe/Paris:20311026T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-11-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311102T100000
+DTEND;TZID=Europe/Paris:20311102T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-11-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311109T100000
+DTEND;TZID=Europe/Paris:20311109T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-11-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311116T100000
+DTEND;TZID=Europe/Paris:20311116T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-11-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311123T100000
+DTEND;TZID=Europe/Paris:20311123T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-11-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311130T100000
+DTEND;TZID=Europe/Paris:20311130T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-12-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311207T100000
+DTEND;TZID=Europe/Paris:20311207T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-12-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311214T100000
+DTEND;TZID=Europe/Paris:20311214T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-12-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311221T100000
+DTEND;TZID=Europe/Paris:20311221T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2031-12-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20311228T100000
+DTEND;TZID=Europe/Paris:20311228T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-01-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320104T100000
+DTEND;TZID=Europe/Paris:20320104T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-01-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320111T100000
+DTEND;TZID=Europe/Paris:20320111T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-01-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320118T100000
+DTEND;TZID=Europe/Paris:20320118T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-01-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320125T100000
+DTEND;TZID=Europe/Paris:20320125T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-02-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320201T100000
+DTEND;TZID=Europe/Paris:20320201T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-02-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320208T100000
+DTEND;TZID=Europe/Paris:20320208T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-02-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320215T100000
+DTEND;TZID=Europe/Paris:20320215T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-02-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320222T100000
+DTEND;TZID=Europe/Paris:20320222T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-02-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320229T100000
+DTEND;TZID=Europe/Paris:20320229T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-03-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320307T100000
+DTEND;TZID=Europe/Paris:20320307T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-03-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320314T100000
+DTEND;TZID=Europe/Paris:20320314T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-03-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320321T100000
+DTEND;TZID=Europe/Paris:20320321T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-03-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320328T100000
+DTEND;TZID=Europe/Paris:20320328T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-04-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320404T100000
+DTEND;TZID=Europe/Paris:20320404T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-04-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320411T100000
+DTEND;TZID=Europe/Paris:20320411T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-04-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320418T100000
+DTEND;TZID=Europe/Paris:20320418T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-04-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320425T100000
+DTEND;TZID=Europe/Paris:20320425T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-05-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320502T100000
+DTEND;TZID=Europe/Paris:20320502T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-05-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320509T100000
+DTEND;TZID=Europe/Paris:20320509T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-05-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320516T100000
+DTEND;TZID=Europe/Paris:20320516T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-05-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320523T100000
+DTEND;TZID=Europe/Paris:20320523T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-05-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320530T100000
+DTEND;TZID=Europe/Paris:20320530T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-06-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320606T100000
+DTEND;TZID=Europe/Paris:20320606T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-06-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320613T100000
+DTEND;TZID=Europe/Paris:20320613T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-06-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320620T100000
+DTEND;TZID=Europe/Paris:20320620T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-06-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320627T100000
+DTEND;TZID=Europe/Paris:20320627T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-07-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320704T100000
+DTEND;TZID=Europe/Paris:20320704T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-07-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320711T100000
+DTEND;TZID=Europe/Paris:20320711T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-07-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320718T100000
+DTEND;TZID=Europe/Paris:20320718T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-07-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320725T100000
+DTEND;TZID=Europe/Paris:20320725T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-08-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320801T100000
+DTEND;TZID=Europe/Paris:20320801T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-08-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320808T100000
+DTEND;TZID=Europe/Paris:20320808T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-08-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320815T100000
+DTEND;TZID=Europe/Paris:20320815T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-08-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320822T100000
+DTEND;TZID=Europe/Paris:20320822T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-08-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320829T100000
+DTEND;TZID=Europe/Paris:20320829T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-09-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320905T100000
+DTEND;TZID=Europe/Paris:20320905T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-09-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320912T100000
+DTEND;TZID=Europe/Paris:20320912T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-09-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320919T100000
+DTEND;TZID=Europe/Paris:20320919T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-09-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20320926T100000
+DTEND;TZID=Europe/Paris:20320926T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-10-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321003T100000
+DTEND;TZID=Europe/Paris:20321003T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-10-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321010T100000
+DTEND;TZID=Europe/Paris:20321010T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-10-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321017T100000
+DTEND;TZID=Europe/Paris:20321017T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-10-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321024T100000
+DTEND;TZID=Europe/Paris:20321024T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-10-31@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321031T100000
+DTEND;TZID=Europe/Paris:20321031T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-11-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321107T100000
+DTEND;TZID=Europe/Paris:20321107T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-11-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321114T100000
+DTEND;TZID=Europe/Paris:20321114T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-11-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321121T100000
+DTEND;TZID=Europe/Paris:20321121T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-11-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321128T100000
+DTEND;TZID=Europe/Paris:20321128T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-12-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321205T100000
+DTEND;TZID=Europe/Paris:20321205T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-12-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321212T100000
+DTEND;TZID=Europe/Paris:20321212T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-12-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321219T100000
+DTEND;TZID=Europe/Paris:20321219T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2032-12-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20321226T100000
+DTEND;TZID=Europe/Paris:20321226T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-01-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330102T100000
+DTEND;TZID=Europe/Paris:20330102T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-01-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330109T100000
+DTEND;TZID=Europe/Paris:20330109T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-01-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330116T100000
+DTEND;TZID=Europe/Paris:20330116T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-01-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330123T100000
+DTEND;TZID=Europe/Paris:20330123T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-01-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330130T100000
+DTEND;TZID=Europe/Paris:20330130T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-02-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330206T100000
+DTEND;TZID=Europe/Paris:20330206T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-02-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330213T100000
+DTEND;TZID=Europe/Paris:20330213T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-02-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330220T100000
+DTEND;TZID=Europe/Paris:20330220T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-02-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330227T100000
+DTEND;TZID=Europe/Paris:20330227T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-03-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330306T100000
+DTEND;TZID=Europe/Paris:20330306T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-03-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330313T100000
+DTEND;TZID=Europe/Paris:20330313T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-03-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330320T100000
+DTEND;TZID=Europe/Paris:20330320T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-03-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330327T100000
+DTEND;TZID=Europe/Paris:20330327T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-04-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330403T100000
+DTEND;TZID=Europe/Paris:20330403T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-04-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330410T100000
+DTEND;TZID=Europe/Paris:20330410T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-04-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330417T100000
+DTEND;TZID=Europe/Paris:20330417T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-04-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330424T100000
+DTEND;TZID=Europe/Paris:20330424T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-05-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330501T100000
+DTEND;TZID=Europe/Paris:20330501T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-05-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330508T100000
+DTEND;TZID=Europe/Paris:20330508T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-05-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330515T100000
+DTEND;TZID=Europe/Paris:20330515T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-05-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330522T100000
+DTEND;TZID=Europe/Paris:20330522T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-05-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330529T100000
+DTEND;TZID=Europe/Paris:20330529T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-06-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330605T100000
+DTEND;TZID=Europe/Paris:20330605T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-06-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330612T100000
+DTEND;TZID=Europe/Paris:20330612T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-06-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330619T100000
+DTEND;TZID=Europe/Paris:20330619T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-06-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330626T100000
+DTEND;TZID=Europe/Paris:20330626T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-07-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330703T100000
+DTEND;TZID=Europe/Paris:20330703T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-07-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330710T100000
+DTEND;TZID=Europe/Paris:20330710T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-07-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330717T100000
+DTEND;TZID=Europe/Paris:20330717T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-07-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330724T100000
+DTEND;TZID=Europe/Paris:20330724T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-07-31@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330731T100000
+DTEND;TZID=Europe/Paris:20330731T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-08-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330807T100000
+DTEND;TZID=Europe/Paris:20330807T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-08-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330814T100000
+DTEND;TZID=Europe/Paris:20330814T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-08-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330821T100000
+DTEND;TZID=Europe/Paris:20330821T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-08-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330828T100000
+DTEND;TZID=Europe/Paris:20330828T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-09-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330904T100000
+DTEND;TZID=Europe/Paris:20330904T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-09-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330911T100000
+DTEND;TZID=Europe/Paris:20330911T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-09-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330918T100000
+DTEND;TZID=Europe/Paris:20330918T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-09-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20330925T100000
+DTEND;TZID=Europe/Paris:20330925T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-10-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331002T100000
+DTEND;TZID=Europe/Paris:20331002T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-10-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331009T100000
+DTEND;TZID=Europe/Paris:20331009T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-10-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331016T100000
+DTEND;TZID=Europe/Paris:20331016T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-10-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331023T100000
+DTEND;TZID=Europe/Paris:20331023T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-10-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331030T100000
+DTEND;TZID=Europe/Paris:20331030T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-11-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331106T100000
+DTEND;TZID=Europe/Paris:20331106T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-11-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331113T100000
+DTEND;TZID=Europe/Paris:20331113T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-11-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331120T100000
+DTEND;TZID=Europe/Paris:20331120T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-11-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331127T100000
+DTEND;TZID=Europe/Paris:20331127T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-12-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331204T100000
+DTEND;TZID=Europe/Paris:20331204T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-12-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331211T100000
+DTEND;TZID=Europe/Paris:20331211T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-12-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331218T100000
+DTEND;TZID=Europe/Paris:20331218T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2033-12-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20331225T100000
+DTEND;TZID=Europe/Paris:20331225T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-01-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340101T100000
+DTEND;TZID=Europe/Paris:20340101T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-01-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340108T100000
+DTEND;TZID=Europe/Paris:20340108T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-01-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340115T100000
+DTEND;TZID=Europe/Paris:20340115T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-01-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340122T100000
+DTEND;TZID=Europe/Paris:20340122T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-01-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340129T100000
+DTEND;TZID=Europe/Paris:20340129T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-02-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340205T100000
+DTEND;TZID=Europe/Paris:20340205T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-02-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340212T100000
+DTEND;TZID=Europe/Paris:20340212T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-02-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340219T100000
+DTEND;TZID=Europe/Paris:20340219T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-02-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340226T100000
+DTEND;TZID=Europe/Paris:20340226T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-03-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340305T100000
+DTEND;TZID=Europe/Paris:20340305T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-03-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340312T100000
+DTEND;TZID=Europe/Paris:20340312T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-03-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340319T100000
+DTEND;TZID=Europe/Paris:20340319T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-03-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340326T100000
+DTEND;TZID=Europe/Paris:20340326T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-04-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340402T100000
+DTEND;TZID=Europe/Paris:20340402T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-04-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340409T100000
+DTEND;TZID=Europe/Paris:20340409T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-04-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340416T100000
+DTEND;TZID=Europe/Paris:20340416T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-04-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340423T100000
+DTEND;TZID=Europe/Paris:20340423T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-04-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340430T100000
+DTEND;TZID=Europe/Paris:20340430T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-05-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340507T100000
+DTEND;TZID=Europe/Paris:20340507T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-05-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340514T100000
+DTEND;TZID=Europe/Paris:20340514T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-05-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340521T100000
+DTEND;TZID=Europe/Paris:20340521T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-05-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340528T100000
+DTEND;TZID=Europe/Paris:20340528T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-06-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340604T100000
+DTEND;TZID=Europe/Paris:20340604T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-06-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340611T100000
+DTEND;TZID=Europe/Paris:20340611T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-06-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340618T100000
+DTEND;TZID=Europe/Paris:20340618T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-06-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340625T100000
+DTEND;TZID=Europe/Paris:20340625T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-07-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340702T100000
+DTEND;TZID=Europe/Paris:20340702T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-07-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340709T100000
+DTEND;TZID=Europe/Paris:20340709T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-07-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340716T100000
+DTEND;TZID=Europe/Paris:20340716T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-07-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340723T100000
+DTEND;TZID=Europe/Paris:20340723T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-07-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340730T100000
+DTEND;TZID=Europe/Paris:20340730T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-08-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340806T100000
+DTEND;TZID=Europe/Paris:20340806T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-08-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340813T100000
+DTEND;TZID=Europe/Paris:20340813T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-08-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340820T100000
+DTEND;TZID=Europe/Paris:20340820T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-08-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340827T100000
+DTEND;TZID=Europe/Paris:20340827T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-09-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340903T100000
+DTEND;TZID=Europe/Paris:20340903T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-09-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340910T100000
+DTEND;TZID=Europe/Paris:20340910T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-09-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340917T100000
+DTEND;TZID=Europe/Paris:20340917T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-09-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20340924T100000
+DTEND;TZID=Europe/Paris:20340924T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-10-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341001T100000
+DTEND;TZID=Europe/Paris:20341001T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-10-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341008T100000
+DTEND;TZID=Europe/Paris:20341008T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-10-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341015T100000
+DTEND;TZID=Europe/Paris:20341015T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-10-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341022T100000
+DTEND;TZID=Europe/Paris:20341022T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-10-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341029T100000
+DTEND;TZID=Europe/Paris:20341029T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-11-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341105T100000
+DTEND;TZID=Europe/Paris:20341105T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-11-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341112T100000
+DTEND;TZID=Europe/Paris:20341112T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-11-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341119T100000
+DTEND;TZID=Europe/Paris:20341119T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-11-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341126T100000
+DTEND;TZID=Europe/Paris:20341126T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-12-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341203T100000
+DTEND;TZID=Europe/Paris:20341203T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-12-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341210T100000
+DTEND;TZID=Europe/Paris:20341210T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-12-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341217T100000
+DTEND;TZID=Europe/Paris:20341217T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-12-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341224T100000
+DTEND;TZID=Europe/Paris:20341224T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2034-12-31@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20341231T100000
+DTEND;TZID=Europe/Paris:20341231T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-01-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350107T100000
+DTEND;TZID=Europe/Paris:20350107T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-01-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350114T100000
+DTEND;TZID=Europe/Paris:20350114T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-01-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350121T100000
+DTEND;TZID=Europe/Paris:20350121T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-01-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350128T100000
+DTEND;TZID=Europe/Paris:20350128T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-02-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350204T100000
+DTEND;TZID=Europe/Paris:20350204T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-02-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350211T100000
+DTEND;TZID=Europe/Paris:20350211T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-02-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350218T100000
+DTEND;TZID=Europe/Paris:20350218T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-02-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350225T100000
+DTEND;TZID=Europe/Paris:20350225T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-03-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350304T100000
+DTEND;TZID=Europe/Paris:20350304T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-03-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350311T100000
+DTEND;TZID=Europe/Paris:20350311T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-03-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350318T100000
+DTEND;TZID=Europe/Paris:20350318T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-03-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350325T100000
+DTEND;TZID=Europe/Paris:20350325T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-04-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350401T100000
+DTEND;TZID=Europe/Paris:20350401T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-04-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350408T100000
+DTEND;TZID=Europe/Paris:20350408T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-04-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350415T100000
+DTEND;TZID=Europe/Paris:20350415T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-04-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350422T100000
+DTEND;TZID=Europe/Paris:20350422T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-04-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350429T100000
+DTEND;TZID=Europe/Paris:20350429T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-05-06@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350506T100000
+DTEND;TZID=Europe/Paris:20350506T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-05-13@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350513T100000
+DTEND;TZID=Europe/Paris:20350513T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-05-20@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350520T100000
+DTEND;TZID=Europe/Paris:20350520T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-05-27@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350527T100000
+DTEND;TZID=Europe/Paris:20350527T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-06-03@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350603T100000
+DTEND;TZID=Europe/Paris:20350603T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-06-10@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350610T100000
+DTEND;TZID=Europe/Paris:20350610T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-06-17@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350617T100000
+DTEND;TZID=Europe/Paris:20350617T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-06-24@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350624T100000
+DTEND;TZID=Europe/Paris:20350624T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-07-01@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350701T100000
+DTEND;TZID=Europe/Paris:20350701T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-07-08@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350708T100000
+DTEND;TZID=Europe/Paris:20350708T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-07-15@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350715T100000
+DTEND;TZID=Europe/Paris:20350715T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-07-22@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350722T100000
+DTEND;TZID=Europe/Paris:20350722T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-07-29@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350729T100000
+DTEND;TZID=Europe/Paris:20350729T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-08-05@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350805T100000
+DTEND;TZID=Europe/Paris:20350805T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-08-12@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350812T100000
+DTEND;TZID=Europe/Paris:20350812T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-08-19@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350819T100000
+DTEND;TZID=Europe/Paris:20350819T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-08-26@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350826T100000
+DTEND;TZID=Europe/Paris:20350826T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-09-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350902T100000
+DTEND;TZID=Europe/Paris:20350902T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-09-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350909T100000
+DTEND;TZID=Europe/Paris:20350909T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-09-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350916T100000
+DTEND;TZID=Europe/Paris:20350916T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-09-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350923T100000
+DTEND;TZID=Europe/Paris:20350923T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-09-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20350930T100000
+DTEND;TZID=Europe/Paris:20350930T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-10-07@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351007T100000
+DTEND;TZID=Europe/Paris:20351007T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-10-14@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351014T100000
+DTEND;TZID=Europe/Paris:20351014T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-10-21@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351021T100000
+DTEND;TZID=Europe/Paris:20351021T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-10-28@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351028T100000
+DTEND;TZID=Europe/Paris:20351028T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-11-04@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351104T100000
+DTEND;TZID=Europe/Paris:20351104T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-11-11@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351111T100000
+DTEND;TZID=Europe/Paris:20351111T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-11-18@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351118T100000
+DTEND;TZID=Europe/Paris:20351118T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-11-25@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351125T100000
+DTEND;TZID=Europe/Paris:20351125T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-12-02@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351202T100000
+DTEND;TZID=Europe/Paris:20351202T113000
+SUMMARY:Culte du dimanche
+DESCRIPTION:Type : Sainte-Cène\n🍷 Sainte-Cène ce dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-12-09@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351209T100000
+DTEND;TZID=Europe/Paris:20351209T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-12-16@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351216T100000
+DTEND;TZID=Europe/Paris:20351216T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-12-23@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351223T100000
+DTEND;TZID=Europe/Paris:20351223T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+BEGIN:VEVENT
+UID:culte-2035-12-30@agenda-roubaix
+DTSTAMP:20261230T011207Z
+DTSTART;TZID=Europe/Paris:20351230T100000
+DTEND;TZID=Europe/Paris:20351230T113000
+SUMMARY:Culte du dimanche
+LOCATION:Église de l'Union & Baptiste — Roubaix
+CATEGORIES:Culte
+END:VEVENT
+END:VCALENDAR
