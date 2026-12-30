@@ -1381,7 +1381,19 @@ window.__INTERVENANTS__ = [
 </script>
 
 <script>
-window.__ADMIN_CODE__ = "DIMANCHE91";
+
+// ── Vérification du code : empreinte PBKDF2 (aucun code en clair dans le dépôt) ──
+window.__CODE_SALT__ = "eglise-roubaix-planning-culte-2026";
+window.__ADMIN_HASH__ = "73c223bbef492a53f7ef317dee23feeffe4a142b6b8d561fce6abc5ef7c46ce0";
+window.codeEmpreinte = async function(code){
+  var enc = new TextEncoder();
+  var cle = await crypto.subtle.importKey('raw', enc.encode(String(code||'').trim().toUpperCase()), 'PBKDF2', false, ['deriveBits']);
+  var bits = await crypto.subtle.deriveBits({name:'PBKDF2', hash:'SHA-256', salt:enc.encode(window.__CODE_SALT__), iterations:150000}, cle, 256);
+  return Array.from(new Uint8Array(bits)).map(function(b){return b.toString(16).padStart(2,'0');}).join('');
+};
+window.__tentatives__ = 0;
+window.codeAttente = function(){ window.__tentatives__++; return window.__tentatives__>3 ? new Promise(function(r){setTimeout(r, Math.min(8000, 800*window.__tentatives__));}) : Promise.resolve(); };
+
 </script>
 
 <!--
@@ -1434,7 +1446,6 @@ window.__FIREBASE_CONFIG__ = {
   var PLANNING_RAW_2028 = JSON.parse(document.getElementById('planning-data-2028').textContent);
   var PLANNING_RAW = PLANNING_RAW_2026;
   var INTERVENANTS_BASE = window.__INTERVENANTS__;
-  var ADMIN_CODE = window.__ADMIN_CODE__;
   var PLANNING_RAW_BY_YEAR = {2026:PLANNING_RAW_2026, 2027:PLANNING_RAW_2027, 2028:PLANNING_RAW_2028};
 
   // ─── Personnes retirées (départ de l'Église) ───────────────────────────
@@ -1985,8 +1996,11 @@ window.__FIREBASE_CONFIG__ = {
     render();
   }
 
-  function tryAdminLogin(){
-    if(state.adminCodeInput.trim() === ADMIN_CODE){
+  async function tryAdminLogin(){
+    await window.codeAttente();
+    var _e = await window.codeEmpreinte(state.adminCodeInput);
+    if(_e === window.__ADMIN_HASH__){
+      window.__tentatives__ = 0;
       state.isAdmin = true;
       state.showLoginAdmin = false;
       state.adminCodeInput = '';

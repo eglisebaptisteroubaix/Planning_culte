@@ -1162,9 +1162,20 @@ window.__FIREBASE_CONFIG__ = {
 };
 // Code d'accès unique pour le Staff
 window.__INTERVENANTS_NOMS_BASE__ = ["Tadeusz POREBA", "Bogdan ZAJAC", "Bernard VERDIERE", "Mateusz JAWDYK", "Silvain LUBAN", "Xavier POREBA", "Geoffrey DARDENNE", "Joseph SOKPO", "Jacques Parent", "Jean-Paul Baley Shabany", "Matheis Zajac", "Jean Matthieu Roupain", "Julien Beaune", "Benjamin Peixoto", "Roberto Peixoto", "Ruth Peixoto", "Bruno Mazure", "Laurence Mazure", "Jannine Viera", "Paulina Jawdyk", "Fabian Mayslin", "Benjamin Florins", "Maryla Zajac", "Joshua Peronno", "Hélène MAGHALHES", "Bartek Iwan", "Olivier Garbe", "Prosper Momo", "Philippe PEM", "Jean BARTHABURU", "Firmin BIKOUTA", "Fabrice FLORINS", "Erdan BEKIROVIC", "Josué PACHECO", "Jean-Gabriel WERBROUCK", "Steeve TONDEREAU", "Carlos GAMEIRO", "Émerick GROS-DESORMEAUX", "Éric ELLANGOMO", "Fred GASPARD", "Gaël BERTHELEAU", "Merzouk BOUTERFA", "Miguel RENDAS", "Moussa BENBAHLOULI", "Rachid TABTI", "Robert BÉDART", "Stéphane DHERINNES", "Thomas PETIAUX", "Caleb AFFOLABI", "Philippe AFFOLABI", "Fancy BANGA", "Adélaïde TABTI", "Ewune MONONO", "Gisèle MAKOUANGOU", "Joëlle PAKULA", "Julie PILLET", "Léa ELLANGOMO", "Lydie PASCAL", "Lysiane-Maguy BATHABURU", "Noëlla DIMWANA", "Ophélie WEISS", "Sabrina BOUTERFA", "Sarah BENZIANI ALLOUACHE", "Sarah RENDAS ALILI", "Stéphanie FLORINS", "Sylvie DECOTTIGNIES", "Valérie HONORÉ", "Veneranda BIZIMUNGU", "Zohra ALLOUACHE", "Zuely GAMEIRO"];
-window.__STAFF_CODE__ = "STAFF91";
-// Code admin (même que l'appli culte)
-window.__ADMIN_CODE__ = "DIMANCHE91";
+
+// ── Vérification des codes : empreintes PBKDF2 (aucun code en clair dans le dépôt) ──
+window.__CODE_SALT__ = "eglise-roubaix-planning-culte-2026";
+window.__ADMIN_HASH__ = "73c223bbef492a53f7ef317dee23feeffe4a142b6b8d561fce6abc5ef7c46ce0";
+window.__STAFF_HASH__ = "de82a5cbf3573f80ed0545ceeedf9ed725fc5c5304fc0f77d5721d356592815d";
+window.codeEmpreinte = async function(code){
+  var enc = new TextEncoder();
+  var cle = await crypto.subtle.importKey('raw', enc.encode(String(code||'').trim().toUpperCase()), 'PBKDF2', false, ['deriveBits']);
+  var bits = await crypto.subtle.deriveBits({name:'PBKDF2', hash:'SHA-256', salt:enc.encode(window.__CODE_SALT__), iterations:150000}, cle, 256);
+  return Array.from(new Uint8Array(bits)).map(function(b){return b.toString(16).padStart(2,'0');}).join('');
+};
+window.__tentatives__ = 0;
+window.codeAttente = function(){ window.__tentatives__++; return window.__tentatives__>3 ? new Promise(function(r){setTimeout(r, Math.min(8000, 800*window.__tentatives__));}) : Promise.resolve(); };
+
 </script>
 
 <script>
@@ -1229,8 +1240,6 @@ window.__STAFF_MEMBRES__ = [
 // ============================================================
 // CONSTANTES
 // ============================================================
-var STAFF_CODE  = window.__STAFF_CODE__;
-var ADMIN_CODE  = window.__ADMIN_CODE__;
 var MEMBRES     = window.__STAFF_MEMBRES__ || [];
 
 var JOURS_FR    = ['Dim','Lun','Mar','Mer','Jeu','Ven','Sam'];
@@ -1887,16 +1896,18 @@ function showToast(msg){
 // ============================================================
 // AUTH
 // ============================================================
-function tryStaffLogin(){
-  var code = state.staffCodeInput.trim().toUpperCase();
-  if(code === ADMIN_CODE){ state.isStaff=true; state.isAdmin=true; state.showLoginStaff=false; state.staffError=''; render(); return; }
-  if(code === STAFF_CODE){ state.isStaff=true; state.isAdmin=false; state.showLoginStaff=false; state.staffError=''; render(); return; }
+async function tryStaffLogin(){
+  await window.codeAttente();
+  var e = await window.codeEmpreinte(state.staffCodeInput);
+  if(e === window.__ADMIN_HASH__){ state.isStaff=true; state.isAdmin=true; state.showLoginStaff=false; state.staffError=''; state.staffCodeInput=''; window.__tentatives__=0; render(); return; }
+  if(e === window.__STAFF_HASH__){ state.isStaff=true; state.isAdmin=false; state.showLoginStaff=false; state.staffError=''; state.staffCodeInput=''; window.__tentatives__=0; render(); return; }
   state.staffError = "Code incorrect. Contactez un administrateur."; render();
 }
 
-function tryAdminLogin(){
-  var code = state.adminCodeInput.trim().toUpperCase();
-  if(code === ADMIN_CODE){ state.isAdmin=true; state.showLoginAdmin=false; state.adminError=''; render(); return; }
+async function tryAdminLogin(){
+  await window.codeAttente();
+  var e = await window.codeEmpreinte(state.adminCodeInput);
+  if(e === window.__ADMIN_HASH__){ state.isAdmin=true; state.showLoginAdmin=false; state.adminError=''; state.adminCodeInput=''; window.__tentatives__=0; render(); return; }
   state.adminError = "Code administrateur incorrect."; render();
 }
 
@@ -2204,7 +2215,9 @@ function buildRecurrenceDates(startISO, freq, endISO, nthWeek, nthDay, finMode, 
 
 // Génère un fichier ICS contenant TOUS les événements Staff + tous les
 // cultes du dimanche couverts par le planning, selon les filtres choisis.
-function exportAgendaGlobal(options){
+var FEED_STAFF_URL = 'https://eglisebaptisteroubaix.github.io/Planning_culte/feeds/26csRGgrG2YckNbQLbgQKQ/agenda.ics';
+
+function construireIcsGlobal(options){
   // options : { includeStaff: bool, includeCulte: bool, audience: 'all'|'union'|'baptiste'|'commun' }
   var includeStaff  = options.includeStaff  !== false;
   var includeCulte  = options.includeCulte  !== false;
@@ -2218,7 +2231,9 @@ function exportAgendaGlobal(options){
     'X-WR-CALNAME:Agenda — Église CEU et Baptiste',
     'X-WR-TIMEZONE:Europe/Paris',
     'METHOD:PUBLISH',
-  ];
+    'REFRESH-INTERVAL;VALUE=DURATION:PT1H',
+    'X-PUBLISHED-TTL:PT1H',
+  ].concat(ICS_VTIMEZONE);
 
   function icsEscape(s){ return (s||'').replace(/\\/g,'\\\\').replace(/;/g,'\\;').replace(/,/g,'\\,').replace(/\n/g,'\\n'); }
   function foldLine(l){
@@ -2228,7 +2243,7 @@ function exportAgendaGlobal(options){
     return out + l;
   }
 
-  var now = toICSStr(new Date());
+  var now = options.dtstamp || toICSStr(new Date());
 
   // ── 1. Événements Staff ──
   if(includeStaff){
@@ -2257,8 +2272,8 @@ function exportAgendaGlobal(options){
       lines.push('BEGIN:VEVENT');
       lines.push(foldLine('UID:staff-' + evt.id + '@agenda-roubaix'));
       lines.push('DTSTAMP:' + now);
-      lines.push('DTSTART:' + toICSStr(dStart));
-      lines.push('DTEND:'   + toICSStr(dEnd));
+      lines.push('DTSTART;TZID=Europe/Paris:' + toICSLocal(dStart));
+      lines.push('DTEND;TZID=Europe/Paris:'   + toICSLocal(dEnd));
       lines.push(foldLine('SUMMARY:'  + icsEscape(evt.titre || '(Sans titre)')));
       if(desc.length) lines.push(foldLine('DESCRIPTION:' + icsEscape(desc.join('\n'))));
       lines.push(foldLine('LOCATION:' + icsEscape('Église de l\'Union & Baptiste — Roubaix')));
@@ -2287,8 +2302,8 @@ function exportAgendaGlobal(options){
       lines.push('BEGIN:VEVENT');
       lines.push(foldLine('UID:culte-' + dateISO + '@agenda-roubaix'));
       lines.push('DTSTAMP:' + now);
-      lines.push('DTSTART:' + toICSStr(dStart));
-      lines.push('DTEND:'   + toICSStr(dEnd));
+      lines.push('DTSTART;TZID=Europe/Paris:' + toICSLocal(dStart));
+      lines.push('DTEND;TZID=Europe/Paris:'   + toICSLocal(dEnd));
       lines.push(foldLine('SUMMARY:'  + icsEscape(titre)));
       if(desc.length) lines.push(foldLine('DESCRIPTION:' + icsEscape(desc.join('\n'))));
       lines.push(foldLine('LOCATION:' + icsEscape('Église de l\'Union & Baptiste — Roubaix')));
@@ -2299,7 +2314,13 @@ function exportAgendaGlobal(options){
 
   lines.push('END:VCALENDAR');
 
-  var ics  = lines.join('\r\n');
+  return lines.join('\r\n');
+}
+window.construireIcsGlobal = construireIcsGlobal;
+window.__donneesPretes = function(){ return Object.keys(state.events||{}).length>0 && Object.keys(PLANNING_CULTE_DATES||{}).length>0; };
+
+function exportAgendaGlobal(options){
+  var ics  = construireIcsGlobal(options);
   var blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
   var url  = URL.createObjectURL(blob);
   var a    = document.createElement('a');
@@ -2362,6 +2383,27 @@ function renderExportCalModal(){
         el('div',{class:'export-cal-section-label'},['Filtrer par audience']),
         el('div',{class:'export-cal-filter'},filterBtns),
       ]) : null,
+
+      // Abonnement automatique (flux ICS mis à jour toutes les ~30 min côté serveur)
+      el('div',{class:'export-cal-section'},[
+        el('div',{class:'export-cal-section-label'},['🔔 Abonnement automatique (recommandé)']),
+        el('div',{style:'font-size:12.5px;color:#5a5a55;margin-bottom:8px;line-height:1.45;'},[
+          'Une seule fois : abonnez votre calendrier à ce lien. Les mises à jour arrivent ensuite toutes seules (Outlook : quelques heures ; Google : 12 à 24 h ; Apple : selon réglage).'
+        ]),
+        el('div',{class:'export-cal-btn-row'},[
+          el('button',{class:'export-cal-big-btn', onclick:function(){
+            var u = FEED_STAFF_URL;
+            (navigator.clipboard && navigator.clipboard.writeText ? navigator.clipboard.writeText(u) : Promise.reject()).then(function(){ showToast('Lien copié — collez-le dans « S\'abonner à un calendrier ».'); }).catch(function(){ window.prompt('Copiez ce lien :', u); });
+          }},[
+            el('span',{class:'ecb-icon'},['🔗']),
+            el('div',{class:'ecb-text'},[ el('span',{class:'ecb-label'},['Copier le lien d\'abonnement']), el('span',{class:'ecb-sub'},['Outlook · Google · Apple'])])
+          ]),
+          el('a',{class:'export-cal-big-btn', href:FEED_STAFF_URL.replace(/^https:/,'webcal:'), style:'text-decoration:none;color:inherit;'},[
+            el('span',{class:'ecb-icon'},['📲']),
+            el('div',{class:'ecb-text'},[ el('span',{class:'ecb-label'},['S\'abonner directement']), el('span',{class:'ecb-sub'},['Apple · Outlook (webcal)'])])
+          ]),
+        ]),
+      ]),
 
       // Boutons d'export
       el('div',{class:'export-cal-section'},[
@@ -2661,6 +2703,16 @@ function toGCalStr(dt){
 }
 
 // Formate une date pour ICS (UTC)
+// Heure « murale » (Europe/Paris) sans décalage, quel que soit le fuseau de l'appareil ou du serveur
+function toICSLocal(dt){
+  return dt.getFullYear() + pad2(dt.getMonth()+1) + pad2(dt.getDate()) + 'T' + pad2(dt.getHours()) + pad2(dt.getMinutes()) + pad2(dt.getSeconds());
+}
+var ICS_VTIMEZONE = [
+  'BEGIN:VTIMEZONE','TZID:Europe/Paris',
+  'BEGIN:DAYLIGHT','TZOFFSETFROM:+0100','TZOFFSETTO:+0200','TZNAME:CEST','DTSTART:19700329T020000','RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU','END:DAYLIGHT',
+  'BEGIN:STANDARD','TZOFFSETFROM:+0200','TZOFFSETTO:+0100','TZNAME:CET','DTSTART:19701025T030000','RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU','END:STANDARD',
+  'END:VTIMEZONE'
+];
 function toICSStr(dt){
   var u = new Date(dt.getTime() - dt.getTimezoneOffset() * 60000);
   return u.getFullYear() + '' + pad2(u.getMonth()+1) + '' + pad2(u.getDate())
@@ -2682,17 +2734,18 @@ function downloadICS(dateISO, culteInfo){
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
     'PRODID:-//Eglise Roubaix//Planning Culte//FR',
+  ].concat(ICS_VTIMEZONE).concat([
     'BEGIN:VEVENT',
     'UID:culte-' + dateISO + '@planning-culte-roubaix',
     'DTSTAMP:' + toICSStr(new Date()),
-    'DTSTART:' + toICSStr(dates.d),
-    'DTEND:' + toICSStr(dates.df),
+    'DTSTART;TZID=Europe/Paris:' + toICSLocal(dates.d),
+    'DTEND;TZID=Europe/Paris:' + toICSLocal(dates.df),
     'SUMMARY:' + titre,
     'DESCRIPTION:' + desc.join('\\n'),
     'LOCATION:Église de l\'Union \\& Baptiste — Roubaix',
     'END:VEVENT',
     'END:VCALENDAR'
-  ].join('\r\n');
+  ]).join('\r\n');
   var blob = new Blob([ics], {type:'text/calendar;charset=utf-8'});
   var url  = URL.createObjectURL(blob);
   var a    = document.createElement('a');
