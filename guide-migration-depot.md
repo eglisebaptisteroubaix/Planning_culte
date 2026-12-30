@@ -48,7 +48,7 @@ Si l'URL n'a pas encore changé, attendez 1 à 2 minutes et rafraîchissez la pa
 
 Déposez les deux fichiers sur le dépôt renommé :
 
-- **`index.html`** — Planning des cultes 2026 (version mise à jour avec code DIMANCHE91)
+- **`index.html`** — Planning des cultes 2026 (version mise à jour)
 - **`calendrier-staff.html`** — Calendrier Staff (valable jusqu'en 2035, aucune mise à jour annuelle)
 
 Pour déposer un fichier sur GitHub sans ligne de commande :
@@ -71,9 +71,7 @@ puis **Commit changes**.
 **URL Calendrier Staff :**
 `https://eglisebaptisteroubaix.github.io/Planning_culte/calendrier-staff.html`
 
-**Codes d'accès :**
-- Calendrier Staff : `Staff91`
-- Administrateur (les deux applis) : `DIMANCHE91`
+**Codes d'accès :** communiqués séparément par l'administrateur (ils ne sont plus écrits dans ce dépôt public).
 
 ---
 
