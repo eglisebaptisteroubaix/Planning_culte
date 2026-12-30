@@ -1165,8 +1165,8 @@ window.__INTERVENANTS_NOMS_BASE__ = ["Tadeusz POREBA", "Bogdan ZAJAC", "Bernard 
 
 // ── Vérification des codes : empreintes PBKDF2 (aucun code en clair dans le dépôt) ──
 window.__CODE_SALT__ = "eglise-roubaix-planning-culte-2026";
-window.__ADMIN_HASH__ = "73c223bbef492a53f7ef317dee23feeffe4a142b6b8d561fce6abc5ef7c46ce0";
-window.__STAFF_HASH__ = "de82a5cbf3573f80ed0545ceeedf9ed725fc5c5304fc0f77d5721d356592815d";
+window.__ADMIN_HASH__ = "c7c47d408f5c0eba1bbb1e90e1a9ea9b41e9892454144fb1991a4807bf654f56";
+window.__STAFF_HASH__ = "68b8f034a38ba01c2641a833c78ee1731ce06a7c13716614304ccaeec378a287";
 window.codeEmpreinte = async function(code){
   var enc = new TextEncoder();
   var cle = await crypto.subtle.importKey('raw', enc.encode(String(code||'').trim().toUpperCase()), 'PBKDF2', false, ['deriveBits']);
